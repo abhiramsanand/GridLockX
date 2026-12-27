@@ -1,0 +1,22 @@
+{
+  "name": "gridlockx",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": ["packages/*", "apps/*"],
+  "scripts": {
+    "test": "npm run test:engine",
+    "test:engine": "vitest run --root packages/engine",
+    "test:online": "npm --prefix functions run build && firebase emulators:exec --project demo-gridlockx --only auth,functions,firestore,database \"vitest run --root tests/online\"",
+    "simulate": "tsx packages/engine/scripts/simulate.ts",
+    "typecheck": "tsc -p packages/engine --noEmit && tsc -p functions --noEmit && tsc -p apps/mobile --noEmit",
+    "emulators": "npm --prefix functions run build && firebase emulators:start --project demo-gridlockx --only auth,functions,firestore,database",
+    "android": "npm --prefix apps/mobile run android",
+    "web": "npm --prefix apps/mobile run web"
+  },
+  "devDependencies": {
+    "firebase-tools": "^16.0.1",
+    "tsx": "^4.23.16",
+    "typescript": "~6.0.3",
+    "vitest": "^5.1.2"
+  }
+}

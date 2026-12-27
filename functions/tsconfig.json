@@ -1,0 +1,11 @@
+{
+  "compilerOptions": {
+    "target": "ES2022", "module": "ESNext", "moduleResolution": "bundler", "lib": ["ES2022"], "types": ["node"],
+    "strict": true, "noUncheckedIndexedAccess": true, "noUnusedLocals": true, "skipLibCheck": true, "noEmit": true,
+    "paths": {
+      "@gridlockx/engine": ["../packages/engine/src/index.ts"],
+      "@gridlockx/protocol": ["../packages/protocol/src/index.ts"]
+    }
+  },
+  "include": ["src"]
+}

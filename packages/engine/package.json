@@ -1,0 +1,9 @@
+{
+  "name": "@gridlockx/engine",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Pure, deterministic rules engine for GridLockX. No React, no Firebase, no clock, no randomness.",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "sideEffects": false
+}

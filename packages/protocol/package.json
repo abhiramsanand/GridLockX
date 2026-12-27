@@ -1,0 +1,9 @@
+{
+  "name": "@gridlockx/protocol",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Document shapes, callable contracts and timing policy shared by the app and Cloud Functions.",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "sideEffects": false
+}
